@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fadhel | Portofolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="js/vendor/lucide.min.js"></script>
+</head>
+<body>
+
+  <!-- TOP ISLAND NAVBAR -->
+  <header class="top-nav-island-wrap">
+    <nav class="nav-island" id="nav-island" aria-label="Main navigation">
+      <svg width="0" height="0" style="position:absolute;pointer-events:none;" aria-hidden="true">
+        <defs>
+          <linearGradient id="nav-g-white" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" style="stop-color: var(--nav-w1, #ffffff)" />
+            <stop offset="100%" style="stop-color: var(--nav-w2, #cfe4ff)" />
+          </linearGradient>
+          <linearGradient id="nav-g-cyan" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" style="stop-color: var(--nav-c1, #e0f2fe)" />
+            <stop offset="100%" style="stop-color: var(--nav-c2, #38bdf8)" />
+          </linearGradient>
+          <linearGradient id="nav-g-blue" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" style="stop-color: var(--nav-b1, #60a5fa)" />
+            <stop offset="100%" style="stop-color: var(--nav-b2, #1d4ed8)" />
+          </linearGradient>
+          <linearGradient id="nav-g-deep" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" style="stop-color: var(--nav-d1, #3b82f6)" />
+            <stop offset="100%" style="stop-color: var(--nav-d2, #1e40af)" />
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <a href="#Home" class="nav-item-link active">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="url(#nav-g-cyan)" d="M12 2.4L15.2 5.6L12 8.8L8.8 5.6Z" />
+          <path fill="url(#nav-g-white)" d="M8.8 5.6L12 8.8L8.3 12.5V20.5H4.2C3.65 20.5 3.2 20.05 3.2 19.5V11.8C3.2 11.4 3.36 11.02 3.64 10.74Z" />
+          <path fill="url(#nav-g-blue)" d="M15.2 5.6L20.36 10.74C20.64 11.02 20.8 11.4 20.8 11.8V19.5C20.8 20.05 20.35 20.5 19.8 20.5H15.7V12.5L12 8.8Z" />
+          <rect x="10.2" y="13.8" width="3.6" height="6.7" rx="0.9" fill="url(#nav-g-cyan)" />
+        </svg>
+        <span>Home</span>
+      </a>
+      <a href="#About" class="nav-item-link">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="url(#nav-g-white)" d="M12 2.8A4.2 4.2 0 0 0 12 11.2Z" />
+          <path fill="url(#nav-g-blue)" d="M12 2.8A4.2 4.2 0 0 1 12 11.2Z" />
+          <path fill="url(#nav-g-white)" d="M12 13.4C7.2 13.4 4.1 15.9 3.6 19.8C3.53 20.35 3.96 20.8 4.5 20.8H12V13.4Z" />
+          <path fill="url(#nav-g-deep)" d="M12 13.4V20.8H19.5C20.04 20.8 20.47 20.35 20.4 19.8C19.9 15.9 16.8 13.4 12 13.4Z" />
+          <path fill="url(#nav-g-cyan)" d="M12 13.4L14.4 16.6L12 20.8L9.6 16.6Z" />
+        </svg>
+        <span>About</span>
+      </a>
+      <a href="#Portofolio" class="nav-item-link">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="url(#nav-g-cyan)" d="M3.2 6.2C3.2 5.43 3.83 4.8 4.6 4.8H9.4L11.6 7.5H3.2Z" />
+          <path fill="url(#nav-g-white)" d="M3.2 7.5H13.4L10.4 19.8H4.6C3.83 19.8 3.2 19.17 3.2 18.4Z" />
+          <path fill="url(#nav-g-blue)" d="M13.4 7.5H19.4C20.17 7.5 20.8 8.13 20.8 8.9V18.4C20.8 19.17 20.17 19.8 19.4 19.8H10.4Z" />
+          <rect x="13.8" y="11.6" width="4.5" height="4.5" rx="1.1" fill="url(#nav-g-cyan)" />
+        </svg>
+        <span>Portfolio</span>
+      </a>
+      <a href="#Contact" class="nav-item-link">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="url(#nav-g-white)" d="M3 7.2C3 6.5 3.4 5.9 4 5.6L12 12.6L4.2 19C3.48 18.74 3 18.06 3 17.3Z" />
+          <path fill="url(#nav-g-deep)" d="M21 7.2V17.3C21 18.06 20.52 18.74 19.8 19L12 12.6L20 5.6C20.6 5.9 21 6.5 21 7.2Z" />
+          <path fill="url(#nav-g-blue)" d="M4.2 19L12 12.6L19.8 19C19.55 19.07 19.3 19.1 19 19.1H5C4.7 19.1 4.45 19.07 4.2 19Z" />
+          <path fill="url(#nav-g-cyan)" d="M4 5.6C4.3 5.45 4.65 5.4 5 5.4H19C19.35 5.4 19.7 5.45 20 5.6L12 12.6Z" />
+        </svg>
+        <span>Contact</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION (#Home): 5-LAYER PARALLAX & FOREST ZOOM-THROUGH -->
+    <section id="Home" class="parallax-section">
+      <div class="parallax-sticky">
+        <div class="parallax-layers">
+          <!-- Layer 1 (z-0): Sky & Moon Backdrop (img10.svg) -->
+          <div id="layer-sky" class="parallax-layer z-[0]" style="transform-origin: center bottom;">
+            <img src="assets/ekawahyu/img10.svg" alt="Sky and Moon Backdrop" class="layer-cover" style="object-position: center 22%;" loading="eager" decoding="async" />
+          </div>
+
+          <!-- Layer 2 (z-10): Mountain Peak Cutout + Dark Fade + Bottom Extension (img20.svg) -->
+          <div id="layer-mountain" class="parallax-layer z-[10]" style="transform-origin: center bottom;">
+            <div class="layer-frame-overflow">
+              <img src="assets/ekawahyu/img20.svg" alt="Mountain Peak" class="layer-cover mountain-img" style="object-position: center 52%;" loading="eager" decoding="async" />
+              <div class="layer-bottom-fade-sm"></div>
+            </div>
+            <div class="layer-dark-ext-40"></div>
+          </div>
+
+          <!-- Layer 3 (z-20): Welcome Title Behind Standing Silhouette -->
+          <div id="layer-title" class="parallax-layer-title z-[20]">
+            <div class="title-inner">
+              <h1 class="hero-main-title">
+                <span class="title-line-1">WELCOME TO MY</span>
+                <span class="title-line-2">PORTOFOLIO</span>
+              </h1>
+            </div>
+          </div>
+
+          <!-- Layer 4 (z-30): Fadhel Standing Silhouette Ridge in Front of Title -->
+          <div id="layer-silhouette" class="parallax-layer z-[30]" style="transform-origin: center bottom;">
+            <div class="layer-frame-overflow">
+              <img src="assets/hero-fadhel-ridge.webp" alt="Muhammad Fadhel Standing on Ridge" class="layer-cover silhouette-img" style="object-position: center 32%;" loading="eager" decoding="async" />
+              <div class="layer-bottom-fade-lg"></div>
+            </div>
+            <div class="layer-dark-ext-68"></div>
+          </div>
+
+          <!-- Layer 5 (z-40): Foreground Forest Canopy Arch (hutan.svg) -->
+          <div id="layer-forest" class="parallax-layer z-[40]" style="transform-origin: center 42%;">
+            <img src="assets/ekawahyu/hutan.svg" alt="Forest Canopy Frame" class="layer-cover object-bottom" loading="eager" />
+          </div>
+
+          <!-- Bottom Smooth Seam Fade -->
+          <div class="parallax-seam-fade z-[35]" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION (#About): TOPOGRAPHY CANVAS + SPIDERMAN SPOTLIGHT + TIMELINES + 3D GLASS FOLDERS -->
+    <section id="About" class="about-section">
+      <div class="about-topo-clip" aria-hidden="true">
+        <div class="about-topo-sticky">
+          <div id="topo-about" class="topo-canvas-host bg-dark-ink" data-topo-bg data-line-color="#64748b" data-line-opacity="0.38" data-levels="12" data-speed="0.45" data-interactive="false">
+            <canvas></canvas>
+          </div>
+        </div>
+        <div class="topo-fade-top"></div>
+        <div class="topo-fade-bottom"></div>
+      </div>
+
+      <div class="about-inner">
+        <div class="section-heading-wrap" data-reveal="fade-up">
+          <h2 class="section-label">About Me</h2>
+        </div>
+
+        <!-- About Hero Trio -->
+        <div class="about-trio-wrap">
+          <div class="about-trio-left" data-reveal="fade-right">
+            <h3 class="about-hero-name">
+              <span class="grad-vi">Hi, I'm</span>
+              <span class="name-line">Fadhel</span>
+              <span class="name-line">Yihua Rafael</span>
+            </h3>
+            <div class="about-cta-wrap">
+              <a href="#Contact" class="primary-blue-btn">
+                <i data-lucide="file-text" class="w-4 h-4"></i>
+                <span>View CV</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Center Portrait with Spiderman Spotlight Reveal & Auto-Hint -->
+          <div class="about-trio-center" data-reveal="fade-up">
+            <div class="portrait-mask-shell">
+              <div id="portrait-stage" class="portrait-stage">
+                <img id="portrait-base-layer" src="assets/profile-cutout.png" alt="Muhammad Fadhel" class="portrait-base-img" loading="lazy" decoding="async" />
+                <div id="portrait-hint-layer" class="portrait-spiderman-hint" aria-hidden="true">
+                  <img src="assets/profile-spiderman.png" alt="Spiderman Hint" class="portrait-spiderman-img" decoding="async" />
+                </div>
+                <div id="portrait-reveal-layer" class="portrait-spiderman-reveal" aria-hidden="true">
+                  <img src="assets/profile-spiderman.png" alt="Spiderman Reveal" class="portrait-spiderman-img" decoding="async" />
+                </div>
+                <div id="portrait-dot-cursor" class="portrait-dot-cursor" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-trio-right" data-reveal="fade-left">
+            <p class="about-bio-copy">
+              Sebagai mahasiswa Teknik Informatika di Sekolah Tinggi Teknologi Terpadu Nurul Fikri (STT-NF), aku berfokus pada pengembangan teknologi yang tidak hanya fungsional, tetapi juga menghadirkan pengalaman digital yang menarik, halus, dan berdampak.
+            </p>
+            <div class="about-cta-wrap">
+              <a href="#Portofolio" class="primary-blue-btn">
+                <i data-lucide="code-2" class="w-4 h-4"></i>
+                <span>View Projects</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education & Experience Open Spotlight Timelines -->
+        <div class="edu-exp-grid" data-reveal="fade-up">
+          <!-- Education Column -->
+          <div class="tl-col">
+            <h4 class="tl-heading">Education</h4>
+            <div id="edu-timeline" class="tl-list-pad">
+              <div class="tl-item is-active" data-has-line="true">
+                <div class="tl-connector" aria-hidden="true"></div>
+                <div class="tl-num-col"><div class="tl-num-badge">1</div></div>
+                <div class="tl-content">
+                  <div class="tl-header-row">
+                    <div class="tl-logo-box is-emblem"><img src="assets/logo-sttnf.png" alt="STT Terpadu Nurul Fikri" /></div>
+                    <span class="tl-org">STT-NF</span>
+                    <span class="tl-year-pill">2024 – Present</span>
+                  </div>
+                  <h5 class="tl-role">Teknik Informatika</h5>
+                  <div class="tl-meta-row">
+                    <span>Sekolah Tinggi Teknologi Terpadu Nurul Fikri</span>
+                    <span class="tl-dot">•</span>
+                    <span class="tl-tag-pill">Undergraduate</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tl-item" data-has-line="false">
+                <div class="tl-num-col"><div class="tl-num-badge">2</div></div>
+                <div class="tl-content">
+                  <div class="tl-header-row">
+                    <div class="tl-logo-box is-emblem"><img src="assets/logo-smkpgri20.png" alt="SMK PGRI 20 Jakarta" /></div>
+                    <span class="tl-org">SMK PGRI 20 Jakarta</span>
+                    <span class="tl-year-pill">2021 – 2024</span>
+                  </div>
+                  <h5 class="tl-role">Teknik Kendaraan Ringan</h5>
+                  <div class="tl-meta-row">
+                    <span>Vocational High School • Jakarta Timur</span>
+                    <span class="tl-dot">•</span>
+                    <span class="tl-tag-pill">TKR</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience Column -->
+          <div class="tl-col">
+            <div>
+              <h4 class="tl-heading">Experience</h4>
+              <div id="exp-scroll-container" class="exp-scroll-container">
+                <div id="exp-timeline">
+                  <div class="tl-item is-active" data-has-line="true">
+                    <div class="tl-connector" aria-hidden="true"></div>
+                    <div class="tl-num-col"><div class="tl-num-badge">1</div></div>
+                    <div class="tl-content">
+                      <div class="tl-header-row">
+                        <div class="tl-logo-box is-emblem"><img src="assets/logo-netcom-icon.png" alt="PT Netcom Scinergy Newsantara" /></div>
+                        <span class="tl-org">PT Netcom Scinergy Newsantara</span>
+                        <span class="tl-year-pill">Sep 2026 – Mar 2027</span>
+                      </div>
+                      <h5 class="tl-role">Product Associate</h5>
+                      <div class="tl-meta-row">
+                        <span>Divisi Product Associate • Magang 6 Bulan</span>
+                        <span class="tl-dot">•</span>
+                        <span class="tl-tag-pill">Internship</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="tl-item" data-has-line="true">
+                    <div class="tl-connector" aria-hidden="true"></div>
+                    <div class="tl-num-col"><div class="tl-num-badge">2</div></div>
+                    <div class="tl-content">
+                      <div class="tl-header-row">
+                        <div class="tl-logo-box is-dark-emblem"><img src="assets/logo-teshpa.png" alt="TESHPA (Tech Shark Patriots)" /></div>
+                        <span class="tl-org">TESHPA STT-NF</span>
+                        <span class="tl-year-pill">2024 – Present</span>
+                      </div>
+                      <h5 class="tl-role">Divisi Logistik</h5>
+                      <div class="tl-meta-row">
+                        <span>Tech Shark Patriots • STT Terpadu Nurul Fikri</span>
+                        <span class="tl-dot">•</span>
+                        <span class="tl-tag-pill">Organization</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="tl-item" data-has-line="false">
+                    <div class="tl-num-col"><div class="tl-num-badge">3</div></div>
+                    <div class="tl-content">
+                      <div class="tl-header-row">
+                        <div class="tl-logo-box"><img src="assets/logo-shopanddrive.png" alt="Shop &amp; Drive" /></div>
+                        <span class="tl-org">Shop &amp; Drive</span>
+                        <span class="tl-year-pill">PKL SMK</span>
+                      </div>
+                      <h5 class="tl-role">Magang Industri (PKL)</h5>
+                      <div class="tl-meta-row">
+                        <span>Astra Otoparts • SMK PGRI 20 Jakarta</span>
+                        <span class="tl-dot">•</span>
+                        <span class="tl-tag-pill">Internship</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="exp-scroll-footer">
+              <button type="button" id="exp-scroll-btn" class="exp-scroll-btn" aria-label="Scroll more experience">
+                <span>Scroll</span>
+                <i data-lucide="chevron-down" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Glass Fanning Folders -->
+        <div class="folders-showcase-grid">
+          <!-- Folder 1: Projects -->
+          <div class="folder-col-item" data-reveal="fade-right">
+            <div class="gf-root" data-tab-index="0" data-appear-delay="0">
+              <div class="gf-stage">
+                <div class="gf-tilt">
+                  <div class="gf-shadow" aria-hidden="true"></div>
+                  <div class="gf-back gf-mask-back" aria-hidden="true">
+                    <div class="gf-back-sheen"></div>
+                  </div>
+                  <svg class="gf-rim gf-back-rim" viewBox="0 0 340 272" aria-hidden="true">
+                    <path d="M0 56A22 22 0 0 1 22 34L146 34C170 34 172 0 198 0L318 0A22 22 0 0 1 340 22L340 250A22 22 0 0 1 318 272L22 272A22 22 0 0 1 0 250Z" />
+                  </svg>
+
+                  <div class="gf-files" role="list" aria-label="Projects contents">
+                    <div role="listitem" class="gf-sheet-slot"><button type="button" class="gf-sheet gf-sheet--art" style="--gf-slot:-1;--gf-depth:3;--gf-jx:-3.2px;--gf-jr:-1.1deg;z-index:1"><img class="gf-sheet-art" src="assets/projects/proj-booksales-api.jpg" alt="BookSales REST API" loading="lazy" /></button></div>
+                    <div role="listitem" class="gf-sheet-slot"><button type="button" class="gf-sheet gf-sheet--art" style="--gf-slot:-0.33;--gf-depth:2;--gf-jx:2.1px;--gf-jr:0.9deg;z-index:2"><img class="gf-sheet-art" src="assets/projects/proj-laundry-bot.jpg" alt="FreshClean Laundry Bot" loading="lazy" /></button></div>
+                    <div role="listitem" class="gf-sheet-slot"><button type="button" class="gf-sheet gf-sheet--art" style="--gf-slot:0.33;--gf-depth:1;--gf-jx:-1.8px;--gf-jr:1.2deg;z-index:3"><img class="gf-sheet-art" src="assets/projects/proj-kasir-warkop.jpg" alt="Kasir Warkop POS" loading="lazy" /></button></div>
+                    <div role="listitem" class="gf-sheet-slot"><button type="button" class="gf-sheet gf-sheet--art" style="--gf-slot:1;--gf-depth:0;--gf-jx:1.5px;--gf-jr:-0.8deg;z-index:4"><img class="gf-sheet-art" src="assets/projects/proj-undangan.jpg" alt="Undangan Pernikahan Digital" loading="lazy" /></button></div>
+                  </div>
+
+                  <div class="gf-front gf-mask-front">
+                    <div class="gf-tint" aria-hidden="true"></div>
+                    <div class="gf-spec" aria-hidden="true"></div>
+                    <svg class="gf-rim gf-front-rim" viewBox="0 0 340 198" aria-hidden="true">
+                      <defs>
+                        <linearGradient id="gf-rim-1" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0" stop-color="#fff" stop-opacity="0.95" />
+                          <stop offset="0.35" stop-color="#fff" stop-opacity="0.35" />
+                          <stop offset="1" stop-color="#fff" stop-opacity="0.12" />
+                        </linearGradient>
+                      </defs>
+                      <path d="M0 22A22 22 0 0 1 22 0L118 0C144 0 146 32 172 32L318 32A22 22 0 0 1 340 54L340 176A22 22 0 0 1 318 198L22 198A22 22 0 0 1 0 176Z" stroke="url(#gf-rim-1)" />
+                    </svg>
+                    <button type="button" class="gf-hit" aria-expanded="false" aria-label="Open Projects, 6 items"></button>
+                    <div class="gf-label">
+                      <span class="gf-meta">6</span>
+                      <span class="gf-title">Projects</span>
+                    </div>
+                  </div>
+
+                  <button type="button" class="gf-key gf-key--more" aria-expanded="false" aria-label="Projects actions">
+                    <svg class="gf-glyph--more" viewBox="0 0 30 12" aria-hidden="true">
+                      <circle cx="6" cy="6" r="1.8" fill="currentColor" stroke="none" />
+                      <circle cx="15" cy="6" r="1.8" fill="currentColor" stroke="none" />
+                      <circle cx="24" cy="6" r="1.8" fill="currentColor" stroke="none" />
+                    </svg>
+                  </button>
+
+                  <div class="gf-menu" role="menu">
+                    <button type="button" class="gf-menu-item" role="menuitem" data-gf-toggle>Open folder</button>
+                    <button type="button" class="gf-menu-item" role="menuitem" data-gf-explore>Explore All Projects</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Folder 2: Certificates -->
+          <div class="folder-col-item" data-reveal="fade-up">
+            <div class="gf-root" data-tab-index="1" data-appear-delay="120">
+              <div class="gf-stage">
+                <div class="gf-tilt">
+                  <div class="gf-shadow" aria-hidden="true"></div>
+                  <div class="gf-back gf-mask-back" aria-hidden="true">
+                    <div class="gf-back-sheen"></div>
+                  </div>
+                  <svg class="gf-rim gf-back-rim" viewBox="0 0 340 272" aria-hidden="true">
+                    <path d="M0 56A22 22 0 0 1 22 34L146 34C170 34 172 0 198 0L318 0A22 22 0 0 1 340 22L340 250A22 22 0 0 1 318 272L22 272A22 22 0 0 1 0 250Z" />
+                  </svg>
+
+                  <div class="gf-files" role="list" aria-label="Certificates contents">
+                    <div role="listitem" class="gf-sheet-slot"><button type="button" class="gf-sheet gf-sheet--art" style="--gf-slot:-0.8;--gf-depth:2;--gf-jx:-2.4px;--gf-jr:-1.1deg;z-index:1"><img class="gf-sheet-art" src="assets/certificates/cert-python-ai.jpg" alt="Python Automation &amp; AI Bot Engineering" loading="lazy" /></button></div>
+                    <div role="listitem" class="gf-sheet-slot"><button type="button" class="gf-sheet gf-sheet--art" style="--gf-slot:0;--gf-depth:1;--gf-jx:0px;--gf-jr:0.6deg;z-index:2"><img class="gf-sheet-art" src="assets/certificates/cert-backend-api.jpg" alt="Backend Engineering &amp; REST API" loading="lazy" /></button></div>
+                    <div role="listitem" class="gf-sheet-slot"><button type="button" class="gf-sheet gf-sheet--art" style="--gf-slot:0.8;--gf-depth:0;--gf-jx:2.2px;--gf-jr:-0.8deg;z-index:3"><img class="gf-sheet-art" src="assets/certificates/cert-fullstack-web.jpg" alt="Full-Stack Web &amp; Frontend Development" loading="lazy" /></button></div>
+                  </div>
+
+                  <div class="gf-front gf-mask-front">
+                    <div class="gf-tint" aria-hidden="true"></div>
+                    <div class="gf-spec" aria-hidden="true"></div>
+                    <svg class="gf-rim gf-front-rim" viewBox="0 0 340 198" aria-hidden="true">
+                      <defs>
+                        <linearGradient id="gf-rim-2" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0" stop-color="#fff" stop-opacity="0.95" />
+                          <stop offset="0.35" stop-color="#fff" stop-opacity="0.35" />
+                          <stop offset="1" stop-color="#fff" stop-opacity="0.12" />
+                        </linearGradient>
+                      </defs>
+                      <path d="M0 22A22 22 0 0 1 22 0L118 0C144 0 146 32 172 32L318 32A22 22 0 0 1 340 54L340 176A22 22 0 0 1 318 198L22 198A22 22 0 0 1 0 176Z" stroke="url(#gf-rim-2)" />
+                    </svg>
+                    <button type="button" class="gf-hit" aria-expanded="false" aria-label="Open Certificates, 3 items"></button>
+                    <div class="gf-label">
+                      <span class="gf-meta">3</span>
+                      <span class="gf-title">Certificates</span>
+                    </div>
+                  </div>
+
+                  <button type="button" class="gf-key gf-key--more" aria-expanded="false" aria-label="Certificates actions">
+                    <svg class="gf-glyph--more" viewBox="0 0 30 12" aria-hidden="true">
+                      <circle cx="6" cy="6" r="1.8" fill="currentColor" stroke="none" />
+                      <circle cx="15" cy="6" r="1.8" fill="currentColor" stroke="none" />
+                      <circle cx="24" cy="6" r="1.8" fill="currentColor" stroke="none" />
+                    </svg>
+                  </button>
+
+                  <div class="gf-menu" role="menu">
+                    <button type="button" class="gf-menu-item" role="menuitem" data-gf-toggle>Open folder</button>
+                    <button type="button" class="gf-menu-item" role="menuitem" data-gf-explore>Explore All Certificates</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Folder 3: Awards -->
+          <div class="folder-col-item folder-col-span" data-reveal="fade-left">
+            <div class="gf-root" data-tab-index="2" data-appear-delay="240">
+              <div class="gf-stage">
+                <div class="gf-tilt">
+                  <div class="gf-shadow" aria-hidden="true"></div>
+                  <div class="gf-back gf-mask-back" aria-hidden="true">
+                    <div class="gf-back-sheen"></div>
+                  </div>
+                  <svg class="gf-rim gf-back-rim" viewBox="0 0 340 272" aria-hidden="true">
+                    <path d="M0 56A22 22 0 0 1 22 34L146 34C170 34 172 0 198 0L318 0A22 22 0 0 1 340 22L340 250A22 22 0 0 1 318 272L22 272A22 22 0 0 1 0 250Z" />
+                  </svg>
+
+                  <div class="gf-files" role="list" aria-label="Awards contents">
+                    <div role="listitem" class="gf-sheet-slot"><button type="button" class="gf-sheet gf-sheet--art" style="--gf-slot:-0.8;--gf-depth:2;--gf-jx:-2.4px;--gf-jr:-1.1deg;z-index:1"><img class="gf-sheet-art" src="assets/awards/award-ai-innovation.jpg" alt="Innovation Award — Applied AI &amp; Smart Automation" loading="lazy" /></button></div>
+                    <div role="listitem" class="gf-sheet-slot"><button type="button" class="gf-sheet gf-sheet--art" style="--gf-slot:0;--gf-depth:1;--gf-jx:0px;--gf-jr:0.6deg;z-index:2"><img class="gf-sheet-art" src="assets/awards/award-fullstack-impact.jpg" alt="Honor of Distinction — Full-Stack &amp; Enterprise Systems" loading="lazy" /></button></div>
+                    <div role="listitem" class="gf-sheet-slot"><button type="button" class="gf-sheet gf-sheet--art" style="--gf-slot:0.8;--gf-depth:0;--gf-jx:2.2px;--gf-jr:-0.8deg;z-index:3"><img class="gf-sheet-art" src="assets/awards/award-creative-ui.jpg" alt="Award of Excellence — Interactive Web &amp; Motion UI" loading="lazy" /></button></div>
+                  </div>
+
+                  <div class="gf-front gf-mask-front">
+                    <div class="gf-tint" aria-hidden="true"></div>
+                    <div class="gf-spec" aria-hidden="true"></div>
+                    <svg class="gf-rim gf-front-rim" viewBox="0 0 340 198" aria-hidden="true">
+                      <defs>
+                        <linearGradient id="gf-rim-3" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0" stop-color="#fff" stop-opacity="0.95" />
+                          <stop offset="0.35" stop-color="#fff" stop-opacity="0.35" />
+                          <stop offset="1" stop-color="#fff" stop-opacity="0.12" />
+                        </linearGradient>
+                      </defs>
+                      <path d="M0 22A22 22 0 0 1 22 0L118 0C144 0 146 32 172 32L318 32A22 22 0 0 1 340 54L340 176A22 22 0 0 1 318 198L22 198A22 22 0 0 1 0 176Z" stroke="url(#gf-rim-3)" />
+                    </svg>
+                    <button type="button" class="gf-hit" aria-expanded="false" aria-label="Open Awards, 3 items"></button>
+                    <div class="gf-label">
+                      <span class="gf-meta">3</span>
+                      <span class="gf-title">Awards</span>
+                    </div>
+                  </div>
+
+                  <button type="button" class="gf-key gf-key--more" aria-expanded="false" aria-label="Awards actions">
+                    <svg class="gf-glyph--more" viewBox="0 0 30 12" aria-hidden="true">
+                      <circle cx="6" cy="6" r="1.8" fill="currentColor" stroke="none" />
+                      <circle cx="15" cy="6" r="1.8" fill="currentColor" stroke="none" />
+                      <circle cx="24" cy="6" r="1.8" fill="currentColor" stroke="none" />
+                    </svg>
+                  </button>
+
+                  <div class="gf-menu" role="menu">
+                    <button type="button" class="gf-menu-item" role="menuitem" data-gf-toggle>Open folder</button>
+                    <button type="button" class="gf-menu-item" role="menuitem" data-gf-explore>Explore All Awards</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GIANT "PORTOFOLIO" ZOOM-THROUGH PORTAL (#Portofolio) -->
+    <section id="Portofolio" aria-label="PORTOFOLIO" style="--gp-length: 1.7; --gp-paper: #030712; --gp-ink: #ffffff; --gp-field: #fafafa; --gp-foreground: #09090b;">
+      <div data-gp-viewport aria-hidden="true"></div>
+
+      <div data-gp-pin>
+        <div data-gp-backdrop aria-hidden="true">
+          <div class="portal-dark-backdrop">
+            <div id="topo-portal-dark" class="topo-canvas-host bg-dark-ink" data-topo-bg data-line-color="#64748b" data-line-opacity="0.38" data-levels="12" data-speed="0.45" data-interactive="false">
+              <canvas></canvas>
+            </div>
+            <div class="portal-top-seam"></div>
+          </div>
+        </div>
+
+        <svg data-gp-art aria-hidden="true" focusable="false">
+          <defs>
+            <clipPath id="gp-word-clip" clipPathUnits="userSpaceOnUse">
+              <text data-gp-glyph x="0" y="0" style="font-family: 'Arial Black', Arial, sans-serif; font-weight: 900; font-size: 100px; font-kerning: none; font-variant-ligatures: none; letter-spacing: 0;">PORTOFOLIO</text>
+            </clipPath>
+          </defs>
+          <rect data-gp-field-rect x="0" y="0" width="100%" height="100%" fill="var(--gp-field, #fafafa)" clip-path="url(#gp-word-clip)" />
+        </svg>
+
+        <div data-gp-choices role="radiogroup" aria-label="Choose the letter to enter through">
+          <button type="button" role="radio" aria-checked="false" tabindex="-1" data-gp-letter="0"></button>
+          <button type="button" role="radio" aria-checked="false" tabindex="-1" data-gp-letter="1"></button>
+          <button type="button" role="radio" aria-checked="false" tabindex="-1" data-gp-letter="2"></button>
+          <button type="button" role="radio" aria-checked="false" tabindex="-1" data-gp-letter="3"></button>
+          <button type="button" role="radio" aria-checked="false" tabindex="-1" data-gp-letter="4"></button>
+          <button type="button" role="radio" aria-checked="false" tabindex="-1" data-gp-letter="5"></button>
+          <button type="button" role="radio" aria-checked="false" tabindex="-1" data-gp-letter="6"></button>
+          <button type="button" role="radio" aria-checked="false" tabindex="-1" data-gp-letter="7"></button>
+          <button type="button" role="radio" aria-checked="false" tabindex="-1" data-gp-letter="8"></button>
+          <button type="button" role="radio" aria-checked="false" tabindex="-1" data-gp-letter="9"></button>
+        </div>
+
+        <div data-gp-caption>
+          <span data-gp-hint>Scroll to enter</span>
+          <a data-gp-enter href="#Portofolio-Gallery">Enter <span aria-hidden="true">↘</span></a>
+        </div>
+      </div>
+
+      <!-- LIGHT WORLD CONTENT REVEALED INSIDE PORTAL -->
+      <div data-gp-content id="Portofolio-content">
+        <div class="light-world-shell">
+          <!-- Sticky Animated Light Topography Canvas -->
+          <div class="light-topo-clip" aria-hidden="true">
+            <div class="light-topo-sticky">
+              <div id="topo-light" class="topo-canvas-host bg-light-ink" data-topo-bg data-line-color="#a1a1aa" data-line-opacity="0.55" data-levels="14" data-speed="0.8" data-interactive="true">
+                <canvas></canvas>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sticky Horizontal Portfolio Gallery -->
+          <div id="Portofolio-Gallery" class="portfolio-gallery-outer">
+            <div class="portfolio-gallery-sticky">
+              <div class="portfolio-gallery-header">
+                <div class="portfolio-title-wrap">
+                  <h2 class="section-label light-section-title">Portofolio</h2>
+                </div>
+                <div class="portfolio-segmented-nav soft-tabbar-shadow" role="tablist" aria-label="Portfolio categories">
+                  <button type="button" class="portfolio-tab-btn active" data-portfolio-tab="0" role="tab" aria-pressed="true">
+                    <i data-lucide="code-2" class="w-4 h-4"></i>
+                    <span>Projects</span>
+                  </button>
+                  <button type="button" class="portfolio-tab-btn" data-portfolio-tab="1" role="tab" aria-pressed="false">
+                    <i data-lucide="award" class="w-4 h-4"></i>
+                    <span>Certificates</span>
+                  </button>
+                  <button type="button" class="portfolio-tab-btn" data-portfolio-tab="2" role="tab" aria-pressed="false">
+                    <i data-lucide="trophy" class="w-4 h-4"></i>
+                    <span>Awards</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="portfolio-stage-wrap">
+                <button type="button" id="proj-arrow-left" class="gallery-circle-arrow left" aria-label="Previous card">
+                  <i data-lucide="chevron-left" class="w-6 h-6"></i>
+                </button>
+                <div id="portfolio-track" class="portfolio-track"></div>
+                <button type="button" id="proj-arrow-right" class="gallery-circle-arrow right" aria-label="Next card">
+                  <i data-lucide="chevron-right" class="w-6 h-6"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3D Flying Depth Photo Gallery -->
+          <section id="Gallery" class="gallery-3d-outer">
+            <div id="gallery-3d-stage" class="gallery-3d-sticky">
+              <div id="gallery-scroll-hint" class="gallery-scroll-hint" aria-hidden="true">
+                <div class="hint-line"></div>
+              </div>
+              <div id="gallery-3d-field" class="gallery-3d-field"></div>
+            </div>
+          </section>
+
+          <!-- Contact & Comments Section (#Contact) -->
+          <section id="Contact" class="contact-section-outer">
+            <div id="contact-motion-wrap" class="contact-motion-wrap">
+              <div class="contact-header-wrap">
+                <h2 class="section-label light-section-title">Hubungi Saya</h2>
+              </div>
+
+              <div class="contact-grid-shell">
+                <div class="contact-dual-grid">
+                  <!-- Left Column: Hubungi + Find Me -->
+                  <div class="contact-left-stack">
+                    <div class="light-card-panel soft-card-shadow">
+                      <div class="mb-6">
+                        <h3 class="card-blue-heading">Hubungi</h3>
+                        <p class="card-muted-sub">Ada yang mau didiskusikan? Langsung kirim pesan aja ya..!</p>
+                      </div>
+                      <form id="contact-form" class="space-y-4">
+                        <div class="light-input-wrap">
+                          <i data-lucide="user" class="input-icon"></i>
+                          <input type="text" name="name" placeholder="Nama Anda" required class="light-field" />
+                        </div>
+                        <div class="light-input-wrap">
+                          <i data-lucide="mail" class="input-icon"></i>
+                          <input type="email" name="email" placeholder="Email Anda" required class="light-field" />
+                        </div>
+                        <div class="light-input-wrap">
+                          <i data-lucide="message-square" class="input-icon textarea-ic"></i>
+                          <textarea name="message" placeholder="Pesan Anda" required class="light-field light-textarea"></textarea>
+                        </div>
+                        <button type="submit" id="cf-submit" class="primary-blue-btn w-full justify-center py-4">
+                          <i data-lucide="send" class="w-5 h-5"></i>
+                          <span>Kirim Pesan</span>
+                        </button>
+                      </form>
+                    </div>
+
+                    <div class="light-card-panel soft-card-shadow">
+                      <h3 class="find-me-title">Find Me</h3>
+                      <div class="social-badges-list">
+                        <a href="https://www.linkedin.com/in/fadhel-rafael-559706277/" target="_blank" rel="noopener noreferrer" class="social-badge-row group">
+                          <span class="social-icon-frame"><img src="assets/ekawahyu/linkedin.webp" alt="LinkedIn" style="transform: scale(1.7);" /></span>
+                          <div class="social-text-col">
+                            <strong>Let's Connect</strong>
+                            <span>on LinkedIn</span>
+                          </div>
+                          <i data-lucide="external-link" class="social-ext-icon"></i>
+                        </a>
+                        <a href="https://www.instagram.com/fadhelrafael_11" target="_blank" rel="noopener noreferrer" class="social-badge-row group">
+                          <span class="social-icon-frame"><img src="assets/ekawahyu/instagram.webp" alt="Instagram" /></span>
+                          <div class="social-text-col">
+                            <strong>Instagram</strong>
+                            <span>@fadhelrafael_11</span>
+                          </div>
+                          <i data-lucide="external-link" class="social-ext-icon"></i>
+                        </a>
+                        <a href="https://github.com/FadhelYihuaRafael" target="_blank" rel="noopener noreferrer" class="social-badge-row group">
+                          <span class="social-icon-frame"><img src="assets/ekawahyu/github.png" alt="GitHub" /></span>
+                          <div class="social-text-col">
+                            <strong>GitHub</strong>
+                            <span>@FadhelYihuaRafael</span>
+                          </div>
+                          <i data-lucide="external-link" class="social-ext-icon"></i>
+                        </a>
+                        <a href="https://wa.me/6285716208964" target="_blank" rel="noopener noreferrer" class="social-badge-row group">
+                          <span class="social-icon-frame"><img src="assets/whatsapp.svg" alt="WhatsApp" /></span>
+                          <div class="social-text-col">
+                            <strong>WhatsApp</strong>
+                            <span>085716208964</span>
+                          </div>
+                          <i data-lucide="external-link" class="social-ext-icon"></i>
+                        </a>
+                      </div>
+
+                      <div class="event-photo-card group">
+                        <img src="assets/fadhel-contact-card.jpg" alt="Fadhel Activity" loading="lazy" />
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Right Column: Komentar -->
+                  <div class="light-card-panel soft-card-shadow comment-col-panel">
+                    <div class="comment-card-header">
+                      <div class="comment-header-icon">
+                        <i data-lucide="message-circle" class="w-6 h-6"></i>
+                      </div>
+                      <h3 class="comment-header-title">Komentar <span id="comment-count">(87)</span></h3>
+                    </div>
+
+                    <form id="comment-form" class="comment-form-block">
+                      <div>
+                        <label for="cm-name" class="field-lbl">Name <span>*</span></label>
+                        <input id="cm-name" type="text" placeholder="Enter your name" required class="light-field no-icon" />
+                      </div>
+                      <div>
+                        <label for="cm-msg" class="field-lbl">Message <span>*</span></label>
+                        <textarea id="cm-msg" placeholder="Write your message here..." required class="light-field no-icon"></textarea>
+                      </div>
+                      <div>
+                        <label class="field-lbl">Profile Photo <span class="opt">(optional)</span></label>
+                        <label class="photo-upload-box">
+                          <input type="file" id="cm-photo" accept="image/*" hidden />
+                          <i data-lucide="image-plus" class="w-4 h-4"></i>
+                          <span id="cm-photo-status">Choose Profile Photo</span>
+                        </label>
+                        <p class="max-file-note">Max file size: 5MB</p>
+                      </div>
+                      <button type="submit" class="primary-blue-btn w-full justify-center py-3.5">
+                        <i data-lucide="send" class="w-4 h-4"></i>
+                        <span>Post Comment</span>
+                      </button>
+                    </form>
+
+                    <div id="comments-list" class="comments-list-scroll custom-scrollbar">
+                      <div class="comment-row" data-pinned-comment>
+                        <div class="comment-pin-badge">
+                          <i data-lucide="pin" class="w-3.5 h-3.5"></i>
+                          <span>Pinned comment</span>
+                        </div>
+                        <div class="comment-row-flex">
+                          <img src="assets/profile-cutout.png" alt="Muhammad Fadhel" class="comment-avatar" />
+                          <div class="flex-grow min-w-0">
+                            <div class="comment-meta-bar">
+                              <div class="comment-author-wrap">
+                                <h4>Muhammad Fadhel</h4>
+                                <span class="admin-pill">Admin</span>
+                              </div>
+                              <span class="comment-date">Mar 25</span>
+                            </div>
+                            <p class="comment-body">Terimakasih sudah mengunjungi web portofolio ku, jangan lupa isi komen ya!!</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="comment-row">
+                        <div class="comment-row-flex">
+                          <div class="comment-avatar-icon"><i data-lucide="user" class="w-5 h-5"></i></div>
+                          <div class="flex-grow min-w-0">
+                            <div class="comment-meta-bar">
+                              <h4>Raka</h4>
+                              <span class="comment-date">Jul 22</span>
+                            </div>
+                            <p class="comment-body">Keren animasi scroll dan efek portal huruf O nya halus banget!</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="comment-row">
+                        <div class="comment-row-flex">
+                          <div class="comment-avatar-icon"><i data-lucide="user" class="w-5 h-5"></i></div>
+                          <div class="flex-grow min-w-0">
+                            <div class="comment-meta-bar">
+                              <h4>Nabila</h4>
+                              <span class="comment-date">Jul 21</span>
+                            </div>
+                            <p class="comment-body">Suka sama folder kaca 3D dan galeri foto melayangnya, clean parah!</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <footer class="site-footer-light">
+            <hr class="footer-rule" />
+            <p class="footer-copy">© 2026 <span>Fadhel™</span>. All Rights Reserved.</p>
+          </footer>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Certificate Lightbox Modal -->
+  <div id="cert-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Certificate full preview">
+    <button type="button" id="cert-modal-close" class="modal-close-btn" aria-label="Close">
+      <i data-lucide="x" class="w-5 h-5"></i>
+    </button>
+    <img id="cert-modal-img" src="" alt="Certificate Preview" class="modal-full-img" />
+  </div>
+
+  <!-- Project Details Modal -->
+  <div id="proj-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Project details">
+    <div class="proj-modal-card">
+      <button type="button" id="proj-modal-close" class="proj-modal-close" aria-label="Close">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <div class="proj-modal-media">
+        <img id="pm-img" src="" alt="" />
+      </div>
+      <div class="proj-modal-body">
+        <h3 id="pm-title"></h3>
+        <p id="pm-desc"></p>
+        <div id="pm-tags" class="proj-modal-tags"></div>
+        <a id="pm-link" href="#" target="_blank" rel="noopener noreferrer" class="primary-blue-btn">
+          <span>Visit Website</span>
+          <i data-lucide="external-link" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/topo-canvas.js"></script>
+  <script src="js/parallax.js"></script>
+  <script src="js/scratch-portrait.js"></script>
+  <script src="js/folders.js"></script>
+  <script src="js/portal-gallery.js"></script>
+  <script src="js/gallery-3d.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
