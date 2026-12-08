@@ -742,6 +742,10 @@ button, input, textarea {
   height: min(320px, 82vw);
   cursor: none;
   user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: none;
 }
 @media (min-width: 640px) {
   .portrait-stage { width: 440px; height: 440px; }
@@ -762,6 +766,8 @@ button, input, textarea {
   object-fit: contain;
   object-position: center bottom;
   pointer-events: none;
+  transform: translateZ(0);
+  backface-visibility: hidden;
 }
 
 .portrait-spiderman-hint {
@@ -790,6 +796,10 @@ button, input, textarea {
   opacity: 0;
   -webkit-mask-repeat: no-repeat;
   mask-repeat: no-repeat;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  will-change: opacity;
+  transition: opacity 0.24s ease;
 }
 
 .portrait-dot-cursor {
